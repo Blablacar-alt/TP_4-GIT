@@ -1,0 +1,12 @@
+<html>
+    <head>
+    </head>
+    <body>
+        <h1>Bonjour</h1>
+        <div>
+            <form action= "connexion.php" method="get">
+                <input type="text" id="identifiant" name="utilisateur" size="23" />
+                <imput type="passeword" id="passeword" name="passeword" size="23" />
+                <input type="submit" value="Se connecter" />
+            </form>
+        </div>
